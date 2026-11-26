@@ -1,5 +1,9 @@
 {
   "version": 1,
-  "include": ["/oauth/*"],
+  "include": [
+    "/oauth/*",
+    "/membros",
+    "/membros/*"
+  ],
   "exclude": []
 }
